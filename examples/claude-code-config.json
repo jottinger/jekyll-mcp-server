@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jekyll-blog": {
+      "command": "jekyll-mcp-server",
+      "env": {
+        "JEKYLL_POSTS_DIR": "/path/to/your/blog/_posts",
+        "JEKYLL_DRAFTS_DIR": "/path/to/your/blog/_drafts"
+      }
+    }
+  }
+}
